@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Next Chapter AI Books</title>
+  <style>
+    /* Reset and base */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+        Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+      background-color: #fff;
+      color: #1c1c1e;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #0071e3;
+      padding: 1.8rem 2rem;
+      color: white;
+      font-weight: 700;
+      font-size: 1.9rem;
+      text-align: center;
+      letter-spacing: 0.06em;
+      user-select: none;
+      box-shadow: 0 4px 12px rgba(0, 113, 227, 0.4);
+    }
+
+    main {
+      flex: 1;
+      max-width: 720px;
+      margin: 3rem auto 4rem auto;
+      padding: 0 1.5rem;
+      text-align: center;
+    }
+
+    main h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 0.2rem;
+      line-height: 1.1;
+      color: #0071e3;
+    }
+
+    main h2 {
+      font-weight: 600;
+      font-size: 1.3rem;
+      margin-top: 3.4rem;
+      margin-bottom: 1rem;
+      color: #4a4a4a;
+    }
+
+    .subtitle {
+      font-weight: 500;
+      font-size: 1.1rem;
+      color: #4a4a4a;
+      max-width: 500px;
+      margin: 0 auto 2.6rem auto;
+      line-height: 1.5;
+    }
+
+    .book-cover {
+      max-width: 280px;
+      width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+      margin: 1rem auto 2.2rem auto;
+      transition: transform 0.3s ease;
+    }
+
+    .book-cover:hover {
+      transform: translateY(-6px) scale(1.05);
+    }
+
+    .btn {
+      background-color: #0071e3;
+      color: white;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 0.9rem 2.4rem;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: background-color 0.3s ease, box-shadow 0.25s ease;
+      box-shadow: 0 8px 16px rgba(0, 113, 227, 0.3);
+      user-select: none;
+      margin: 0.5rem 0;
+    }
+
+    .btn:hover,
+    .btn:focus {
+      background-color: #005bb5;
+      box-shadow: 0 12px 24px rgba(0, 91, 181, 0.5);
+      outline: none;
+    }
+
+    .email-section {
+      margin-top: 3rem;
+    }
+
+    .email-description {
+      font-size: 1rem;
+      font-weight: 500;
+      max-width: 460px;
+      margin: 0 auto 1.6rem auto;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem 0;
+      color: #999;
+      font-size: 0.9rem;
+      user-select: none;
+      border-top: 1px solid #eee;
+      margin-top: auto;
+    }
+
+    @media (max-width: 440px) {
+      main h1 {
+        font-size: 2rem;
+      }
+      .book-cover {
+        max-width: 90vw;
+      }
+      .btn {
+        width: 100%;
+        padding: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>Next Chapter AI Books</header>
+
+  <main>
+    <h1>Profit Powered</h1>
+    <p class="subtitle">The AI Blueprint to Online Wealth</p>
+    <img
+      class="book-cover"
+      src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=280&q=80"
+      alt="Profit Powered Book Cover"
+    />
+
+    <p>
+      Discover how to leverage AI tools to create passive income streams,
+      automate work, and launch profitable businesses — even if you’re starting
+      from zero.
+    </p>
+
+    <!-- Stripe Checkout Button -->
+    <a
+      href="https://buy.stripe.com/7sYeVd8YGcO1fiLc1S7EQ01"
+      target="_blank"
+      rel="noopener"
+      class="btn"
+      >Subscribe for $10/month</a
+    >
+
+    <section class="email-section">
+      <h2>Unlock Your First $100 Online — Free Guide Inside</h2>
+      <p class="email-description">
+        Sign up to receive a free sample chapter and get exclusive updates on new
+        releases.
+      </p>
+      <a
+        href="https://forms.gle/your-google-form-link"
+        target="_blank"
+        rel="noopener"
+        class="btn"
+        >Sign Up Free</a
+      >
+    </section>
+  </main>
+
+  <footer>© 2025 Julian Muñoz. All rights reserved.</footer>
+</body>
+</html>
